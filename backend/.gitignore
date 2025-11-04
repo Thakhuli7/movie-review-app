@@ -1,0 +1,7 @@
+# Firebase service account key
+serviceAccountKey.json
+
+# Other sensitive files
+.env
+config.json
+*.key
